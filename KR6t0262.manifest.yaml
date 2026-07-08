@@ -1,0 +1,99 @@
+canonical_identifier: bkk:krp/KR6t0262/v1
+canonical_location: https://kanripo.org/bkk/KR6t0262/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0262_001.yaml, hash: 'sha256:df88417ac044fe17671f4eae9604876c224d7ce3f6f2bbf1920b45063e87e2f9'}
+  - {seq: 2, filename: KR6t0262_002.yaml, hash: 'sha256:26d4626f99d4712b08ff8e6ddc976de4165e3ec729836987fee3ec270b672412'}
+  - {seq: 3, filename: KR6t0262_003.yaml, hash: 'sha256:53e37f9224ae6915dc154aaa3ff5f9f524c0f01fe4243d70e78ecdede8781d75'}
+  - {seq: 4, filename: KR6t0262_004.yaml, hash: 'sha256:4040c317287609f7fabf5a13506fa475f6acaa53da22b08354e3b7e363c67f59'}
+  - {seq: 5, filename: KR6t0262_005.yaml, hash: 'sha256:576d08c009af3cfdfec3a3a169f1732919ede2e514269359003a1a7abce48320'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0262_001.markers.yaml, hash: 'sha256:942fccb5b8b73d153653f34a017bcc768fe4fd3e87a25945a127c2a0dc76abd8'}
+  - {seq: 2, role: markers, filename: assets/KR6t0262_002.markers.yaml, hash: 'sha256:c70b8b73f922e28100fec243f654dd9bf031668ba713202364a0af0a2ed8d1ed'}
+  - {seq: 3, role: markers, filename: assets/KR6t0262_003.markers.yaml, hash: 'sha256:550d4df921afb2c984bd76166449d2cfd066799d65d300988526d8c62215ad33'}
+  - {seq: 4, role: markers, filename: assets/KR6t0262_004.markers.yaml, hash: 'sha256:810111e213ecde06e787721d56eb8d51c3107fa682b7af513fb46fbae494fc20'}
+  - {seq: 5, role: markers, filename: assets/KR6t0262_005.markers.yaml, hash: 'sha256:d736121575e986dcf0f04cb25dd3f256764bb91f567a99bd31cc63d19d4729aa'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 967
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 11554
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 8951
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 12317
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 10945
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6t0262_T_005-0534a04.h.5
+    span:
+    - body
+    - 0
+    - 10945
+  label: 義堂和尙語録卷第四
+  type: section
+  level: 2
+metadata:
+  title: 義堂和尚語録
+  identifiers:
+    krp: KR6t0262
+    canon: T
+    vol: '80'
+    'no': '2556'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0262.xml
+  edition:
+    short: bkk
+hash: sha256:d4f3bb5d757c3580c567abccba1264f87635bbd4ceccd1d856f95d98361ba067
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
